@@ -31,3 +31,8 @@ The release workflow runs that command only after verifying the checkout is exac
 The human implementation-time figure is an estimate derived from the same published release count, not a measured duration: `hand-written non-blank project lines ÷ 15-30 reviewed lines per developer-hour`, with additional project-specific complexity multipliers stated beside any published estimate. Vendored or third-party files, dependency directories, lockfiles, build output, generated catalog data, and bulk image archives are excluded from the hand-written input. This produces a range rather than false single-number precision, and it must be refreshed from the workflow-produced count when a release is published.
 
 Documentation: [feature index](docs/README.md), [installer and updater proof inventory](docs/features/installer-update-proof.md), [automatic updates](docs/features/automatic-update.md).
+
+## Feature conditions
+
+Each feature the software ships is protected by its own condition in `LICENSE`. No one may modify,
+remove, disable or bypass a protected feature without written permission.
